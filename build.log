@@ -1,0 +1,12 @@
+make -C /lib/modules/6.8.0-1030-azure/build M=/workspaces/Device-Driver modules
+make[1]: Entering directory '/usr/src/linux-headers-6.8.0-1030-azure'
+warning: the compiler differs from the one used to build the kernel
+  The kernel was built by: x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+  You are using:           gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0
+  CC [M]  /workspaces/Device-Driver/iot_sensor.o
+  MODPOST /workspaces/Device-Driver/Module.symvers
+  CC [M]  /workspaces/Device-Driver/iot_sensor.mod.o
+  LD [M]  /workspaces/Device-Driver/iot_sensor.ko
+  BTF [M] /workspaces/Device-Driver/iot_sensor.ko
+Skipping BTF generation for /workspaces/Device-Driver/iot_sensor.ko due to unavailability of vmlinux
+make[1]: Leaving directory '/usr/src/linux-headers-6.8.0-1030-azure'
